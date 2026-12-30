@@ -1,51 +1,33 @@
 # Emergent Labs
 
-A small collective of product engineers building and exploring at the edge of technology — chasing ideas, building tools, and exploring possibilities.
+A small lab of engineers and designers building practical tools, in the open where we can.
 
 ![Emergent Labs](./assets/hero-github-banner.png)
 
----
-
-## Where we plug in
-
-Most of the time we're heads-down building. When we do work with others, it's usually one of two conversations:
-
-- **Founders & product teams — *building or scaling software?*** Apps, platforms, POCs, architecture, infrastructure, and technical leadership.
-- **Small business owners — *wondering where AI actually fits?*** A one-day review of your workflows, tools, and the practical AI opportunities (and the parts best left alone).
+Emergent Labs is a small group of software engineers and designers. We explore new technology and build tools that solve practical problems: some for our own use, some with the teams we work alongside. We publish in the open where we can, collaborate closely rather than hand work off, and take on most new work by referral.
 
 ---
 
-## How we think
+## What we build
 
-Same loop whether it's someone else's problem or our own:
+- [SiteScan](https://sitescan.emergentlabs.xyz): an evidence-based scan of what crawlers and AI agents can fetch, read, and cite from a public URL.
+- [Snapshot](https://snapshot.emergentlabs.xyz): crawls a public site, screenshots every page, and exports the run as labelled evidence.
+- [ObjectReader](https://json-viewer.emergentlabs.xyz): turns a developer snippet or structured object into something a non-technical reader can review.
 
-- **Prove the problem.** Is it real, and is it worth solving? Most ideas die here, and that's fine.
-- **Understand why it's a problem.** The obvious pain is rarely the root. Dig until the real constraint shows up.
-- **Name the assumptions and constraints.** Technical, operational, financial — what's actually true vs. what we're guessing.
-- **Build and iterate.** Ship something real enough to learn from, then let feedback drive the next move.
-
-We prefer:
-
-- lean execution over process
-- practical systems over slide decks
-- shipping over meetings
-- judgment over unnecessary complexity
+The full list, with what each tool takes and returns, is at [emergentlabs.xyz/tools](https://www.emergentlabs.xyz/tools).
 
 ---
 
-## Areas We Work In
+## How we work
 
-Fintech • Payments • AI Systems • Blockchain • Infrastructure • Internal Tooling • Technical Operations
+Build only what you need to prove the next assumption, then decide what it should become:
 
----
+- **Prototype.** A working version, small enough to throw away and real enough to test the idea.
+- **Validate.** Put it in front of the people and systems it has to work with. Keep what holds.
+- **Build.** Build out the parts the evidence supports. Leave the rest.
+- **Iterate.** Name the next assumption and go around again.
 
-## Current Interests
-
-- AI-assisted workflows
-- Financial infrastructure
-- Human-centered automation
-- Mobile wallet experiences
-- Practical operational systems
+More at [emergentlabs.xyz/approach](https://www.emergentlabs.xyz/approach).
 
 ---
 
@@ -53,8 +35,8 @@ Fintech • Payments • AI Systems • Blockchain • Infrastructure • Intern
 
 Two ways in, depending on where you are:
 
-- **Building or scaling software?** → [Talk through the situation](https://www.emergentlabs.xyz/lets-talk/)
-- **Wondering where AI actually fits?** → [Book a one-day AI audit](https://www.emergentlabs.xyz/ai-audit-for-small-businesses)
+- **Building or scaling software?** → [Talk through the situation](https://www.emergentlabs.xyz/lets-talk)
+- **Wondering where AI actually fits?** → [The small business AI audit](https://www.emergentlabs.xyz/ai-audit-for-small-businesses)
 - **Anything else:** hello@emergentlabs.xyz
 
 ### Secure Communication
